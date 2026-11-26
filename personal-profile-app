@@ -1,0 +1,8 @@
+cd /workspaces/back-end-development-and-apis/build-a-personal-profile-app
+echo node_modules > .gitignore
+git init
+git add .gitignore package.json package-lock.json server.js
+git commit -m "Personal profile app"
+git branch -M main
+git remote add origin https://github.com/JhonattanF20/personal-profile-app.git
+git push -u origin main
